@@ -1,9 +1,52 @@
 {
     "default_route_id_enabled": true,
     "use_route_short_name_for_route_id": true,
+    "route_short_name_to_route_id_configs": [
+        {
+            "route_short_name": "UGGO_PTA_NAVBERRET",
+            "route_id": 1620114122
+        },
+        {
+            "route_short_name": "NB",
+            "route_id": 1402000
+        },
+        {
+            "route_short_name": "NN",
+            "route_id": 1414000
+        },
+        {
+            "route_short_name": "NR",
+            "route_id": 1418000
+        },
+        {
+            "route_short_name": "NS",
+            "route_id": 1419000
+        }
+    ],
+    "route_id_cleanup_regex": "^UGGO_",
     "default_route_long_name_enabled": true,
     "direction_finder_enabled": true,
     "trip_headsign_remove_via": true,
-    "trip_headsign_cleaners": [],
+    "direction_finder_disabled_until": {
+        "17": "20271229",
+        "18": "20271229",
+        "19": "20271229",
+        "131": "20271229",
+        "132": "20271229",
+        "150": "20271229",
+        "160": "20271229",
+        "194": "20271229",
+        "1402000": "20271229",
+        "14000002": "20271229"
+    },
+    "allow_non_descriptive_head_signs_until_not": {
+        "17": "20271229"
+    },
+    "trip_headsign_cleaners_not": [
+        {
+            "regex": "^\\d+$",
+            "comment": "Remove digit-only trip headsigns"
+        }
+    ],
     "stop_name_cleaners": []
 }
